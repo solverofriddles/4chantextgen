@@ -1,0 +1,22 @@
+<body style="background-color: #ede0d6;">
+
+    <script>
+        function update() {
+            document.getElementById("output").innerHTML =
+                ">" + String(document.getElementById("input").value).replaceAll("\n", "<br> >")
+                    .replaceAll("{", "<img src='").replaceAll("}", "'></img>")
+                    .replaceAll('>[', "<span style='color:#000000'>")
+                        .replaceAll('[', "<span style='color:#000000'>")
+                        .replaceAll(']', "</span>")
+        }
+    </script>
+
+    <br> use { } for image links, and [ ] for quotes <br>
+    <textarea id="input" oninput="update()" cols="24" rows="24"></textarea>
+    <br><br>
+
+    <p id="output" style="color: #7a983a; "> </p>
+
+    </textarea>
+
+</body>
