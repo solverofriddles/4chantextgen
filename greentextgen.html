@@ -1,17 +1,17 @@
-<body style="background-color: #ede0d6;">
+<body style="background-color: #ede0d6; margin: 5%;">
 
     <script>
         function update() {
             document.getElementById("output").innerHTML =
                 ">" + String(document.getElementById("input").value).replaceAll("\n", "<br> >")
                     .replaceAll("{", "<img src='").replaceAll("}", "'></img>")
-                    .replaceAll('>[', "<span style='color:#000000'>")
+                    .replaceAll('>[', "<span style='color:#6a0005'>")
                         .replaceAll('[', "<span style='color:#000000'>")
                         .replaceAll(']', "</span>")
         }
     </script>
 
-    <br> use { } for image links, and [ ] for quotes <br>
+    <br> use { } for image links, and [ ] for quotes <br><br>
     <textarea id="input" oninput="update()" cols="24" rows="24"></textarea>
     <br><br>
 
